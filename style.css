@@ -1,7 +1,21 @@
 
-/* =================================
-   BLUE SILVER PINK FLORAL THEME
-================================= */
+/* =====================================
+   HANDRINA SULISTIA
+   BLUE - SILVER - PINK FLORAL THEME
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --blue: #789bbd;
+  --navy: #354f70;
+  --silver: #bdc8d4;
+  --pink: #f3c9d8;
+  --light-pink: #fff0f5;
+  --light-blue: #edf5fb;
+  --white: #ffffff;
+  --text: #526176;
+}
 
 * {
   margin: 0;
@@ -10,62 +24,49 @@
   scroll-behavior: smooth;
 }
 
-:root {
-  --blue: #789bbd;
-  --dark-blue: #344d6b;
-  --light-blue: #eaf3fa;
-  --silver: #b9c4d0;
-  --pink: #f4cbd8;
-  --soft-pink: #fff0f5;
-  --white: #ffffff;
-  --text: #46576c;
-}
-
 body {
   font-family: 'DM Sans', sans-serif;
   color: var(--text);
   line-height: 1.8;
-  background:
-    radial-gradient(circle at 10% 15%, #f9dce7 0, transparent 25%),
-    radial-gradient(circle at 90% 35%, #dcebf8 0, transparent 28%),
-    linear-gradient(135deg, #f8faff, #edf3f8, #fff3f7);
+  background: linear-gradient(135deg, #f3f8fd, #fff0f5, #e9f1f8);
   overflow-x: hidden;
 }
 
-/* FLORAL DECORATION */
+/* SECTION */
 
 section {
+  padding: 80px 9%;
   position: relative;
-  padding: 85px 9%;
 }
 
-section:nth-of-type(even)::after {
-  content: "❀";
+/* DECORATIVE FLOWERS */
+
+section::after {
+  content: "✿";
   position: absolute;
   right: 25px;
-  bottom: 15px;
-  font-size: 65px;
-  color: #e8b9cb;
-  opacity: 0.35;
+  bottom: 12px;
+  font-size: 55px;
+  color: #e7b7ca;
+  opacity: 0.45;
   pointer-events: none;
 }
 
-section:nth-of-type(odd)::before {
-  content: "✿";
+section::before {
+  content: "❀";
   position: absolute;
   left: 20px;
-  top: 20px;
-  font-size: 48px;
-  color: #a9c4dc;
-  opacity: 0.35;
+  top: 15px;
+  font-size: 40px;
+  color: #9db8d2;
+  opacity: 0.4;
   pointer-events: none;
 }
 
 /* HEADER */
 
 header {
-  background: rgba(52, 77, 107, 0.96);
-  backdrop-filter: blur(12px);
+  background: rgba(53, 79, 112, 0.97);
   padding: 18px 8%;
   display: flex;
   justify-content: space-between;
@@ -73,12 +74,12 @@ header {
   position: sticky;
   top: 0;
   z-index: 100;
-  border-bottom: 2px solid #d8c5d1;
-  box-shadow: 0 5px 20px #344d6b20;
+  border-bottom: 3px solid var(--pink);
+  box-shadow: 0 5px 20px #354f7020;
 }
 
 .logo {
-  color: #fff1f6;
+  color: #fff0f5;
   font-family: 'Playfair Display', serif;
   font-size: 25px;
   font-weight: bold;
@@ -113,16 +114,14 @@ nav a:hover {
 /* HOME */
 
 .hero {
-  min-height: 590px;
-  background:
-    radial-gradient(circle at 15% 20%, #f6dce7, transparent 30%),
-    linear-gradient(125deg, #dceaf5, #8faac6, #526d8e);
+  min-height: 580px;
+  background: linear-gradient(125deg, #e8d9e7, #91b3d1, #526e91);
   color: white;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 45px;
-  border-radius: 0 0 75px 75px;
+  border-radius: 0 0 70px 70px;
   overflow: hidden;
 }
 
@@ -135,17 +134,17 @@ nav a:hover {
   font-size: clamp(38px, 6vw, 60px);
   line-height: 1.2;
   margin: 15px 0;
-  color: #fff;
-  text-shadow: 0 3px 12px #344d6b40;
+  color: white;
+  text-shadow: 0 3px 12px #354f7040;
 }
 
 .hero p {
-  color: #f7faff;
+  color: #f9fbff;
   margin-bottom: 20px;
 }
 
 .tagline {
-  color: #ffe3ed;
+  color: #ffe5ee;
   letter-spacing: 2px;
   font-size: 13px;
   text-transform: uppercase;
@@ -155,15 +154,15 @@ nav a:hover {
   width: 290px;
   height: 350px;
   object-fit: cover;
-  border-radius: 150px 150px 30px 30px;
-  border: 7px solid #f8eaf0;
-  outline: 3px solid #aab9cb;
-  box-shadow: 0 15px 35px #344d6b40;
+  border-radius: 150px 150px 28px 28px;
+  border: 7px solid white;
+  outline: 3px solid var(--silver);
+  box-shadow: 0 15px 35px #354f7040;
   transition: 0.4s;
 }
 
 .hero img:hover {
-  transform: translateY(-8px) rotate(2deg);
+  transform: translateY(-8px);
 }
 
 /* TITLES */
@@ -171,24 +170,23 @@ nav a:hover {
 .section-title {
   font-family: 'Playfair Display', serif;
   font-size: 36px;
-  color: var(--dark-blue);
+  color: var(--navy);
   margin-bottom: 12px;
 }
 
 .section-title::after {
-  content: "  ✿";
-  color: #df9fb7;
-  font-size: 25px;
+  content: " ✿";
+  color: #df9db8;
 }
 
 .section-subtitle {
-  color: #8292a6;
+  color: #8797aa;
   margin-bottom: 30px;
 }
 
 .light-section {
-  background: linear-gradient(135deg, #e8f1f8, #fff0f5);
-  border-radius: 55px;
+  background: linear-gradient(135deg, #e7f0f8, #fff0f5);
+  border-radius: 50px;
   margin: 25px 3%;
 }
 
@@ -206,7 +204,7 @@ nav a:hover {
   object-fit: cover;
   border-radius: 25px;
   border: 6px solid white;
-  box-shadow: 0 12px 30px #8ca3bd45;
+  box-shadow: 0 12px 30px #789bbd45;
 }
 
 .about-text {
@@ -214,7 +212,7 @@ nav a:hover {
 }
 
 .about-text h3 {
-  color: #657f9f;
+  color: var(--blue);
   font-family: 'Playfair Display', serif;
   font-size: 25px;
   margin-bottom: 12px;
@@ -230,10 +228,10 @@ nav a:hover {
 }
 
 .card {
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.9);
   padding: 28px;
   border-radius: 22px;
-  border: 1px solid #e3d5df;
+  border: 1px solid #e8d6e0;
   box-shadow: 0 8px 25px #789bbd20;
   transition: 0.35s;
   position: relative;
@@ -245,7 +243,7 @@ nav a:hover {
   position: absolute;
   right: 12px;
   bottom: 5px;
-  font-size: 35px;
+  font-size: 36px;
   color: #efc6d6;
   opacity: 0.55;
 }
@@ -253,11 +251,10 @@ nav a:hover {
 .card:hover {
   transform: translateY(-8px);
   box-shadow: 0 15px 30px #789bbd35;
-  border-color: #e7b9cd;
 }
 
 .card h3 {
-  color: #5d7899;
+  color: #607d9e;
   margin-bottom: 10px;
   font-family: 'Playfair Display', serif;
   font-size: 21px;
@@ -283,14 +280,12 @@ nav a:hover {
 /* SOCIAL MEDIA */
 
 .social-section {
-  background:
-    radial-gradient(circle at 90% 15%, #e8b9ce, transparent 30%),
-    linear-gradient(135deg, #526d8e, #344d6b);
+  background: linear-gradient(135deg, #526e91, #354f70);
   color: white;
   text-align: center;
-  border-radius: 65px;
+  border-radius: 60px;
   margin: 25px 3%;
-  box-shadow: 0 12px 30px #344d6b25;
+  box-shadow: 0 12px 30px #354f7025;
 }
 
 .social-section .section-title {
@@ -298,7 +293,7 @@ nav a:hover {
 }
 
 .social-section .section-subtitle {
-  color: #f5eaf0;
+  color: #f8eaf0;
 }
 
 .social-section .section-title::after {
@@ -316,8 +311,8 @@ nav a:hover {
 .social-links a {
   display: inline-block;
   padding: 13px 28px;
-  background: linear-gradient(135deg, #fff, #f9e5ed);
-  color: #526d8e;
+  background: linear-gradient(135deg, white, #f9e5ed);
+  color: #526e91;
   border: 1px solid #e5c5d5;
   border-radius: 30px;
   text-decoration: none;
@@ -327,8 +322,7 @@ nav a:hover {
 }
 
 .social-links a:hover {
-  background: #f2bfd2;
-  color: #344d6b;
+  background: var(--pink);
   transform: translateY(-5px);
 }
 
@@ -336,8 +330,8 @@ nav a:hover {
 
 .contact {
   text-align: center;
-  background: linear-gradient(135deg, #fff, #f8e8ef);
-  border-radius: 55px;
+  background: linear-gradient(135deg, white, #fff0f5);
+  border-radius: 50px;
   margin: 25px 3%;
   box-shadow: 0 8px 25px #789bbd15;
 }
@@ -349,30 +343,15 @@ nav a:hover {
 /* FOOTER */
 
 footer {
-  background: #344d6b;
-  color: #f7eaf0;
+  background: #354f70;
+  color: #fff0f5;
   text-align: center;
   padding: 28px;
   font-size: 13px;
   border-top: 4px solid #e9c3d3;
 }
 
-/* ANIMATION */
-
-@keyframes gentleFloat {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-6px);
-  }
-}
-
-.logo {
-  animation: gentleFloat 4s ease-in-out infinite;
-}
-
-/* MOBILE */
+/* MOBILE MENU */
 
 @media (max-width: 768px) {
   header {
@@ -390,7 +369,7 @@ footer {
     top: 65px;
     left: 0;
     width: 100%;
-    background: #344d6b;
+    background: #354f70;
     padding: 20px 8%;
   }
 
@@ -408,7 +387,7 @@ footer {
   .hero {
     padding-top: 60px;
     padding-bottom: 60px;
-    border-radius: 0 0 45px 45px;
+    border-radius: 0 0 40px 40px;
   }
 
   .hero img {
